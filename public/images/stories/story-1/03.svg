@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="g4_800" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae8e0"/>
+      <stop offset="55%" stop-color="#e6b8a2"/>
+      <stop offset="100%" stop-color="#922c30"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g4_800)"/>
+  <circle cx="400" cy="440" r="176" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+  <circle cx="400" cy="440" r="112.00000000000001" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#ffffff" font-style="italic">Aarav & Meera</text>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="2" fill="rgba(255,255,255,0.88)">STORY PHOTO 03</text>
+</svg>

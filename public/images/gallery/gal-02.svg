@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g1normal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff3e6"/>
+      <stop offset="55%" stop-color="#ecc8a8"/>
+      <stop offset="100%" stop-color="#7c3f26"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g1normal)"/>
+  
+  <circle cx="400" cy="264" r="132" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+  <circle cx="400" cy="264" r="84.00000000000001" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#ffffff" font-style="italic">Pre-Wedding</text>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="2" fill="rgba(255,255,255,0.88)">FRAME 02</text>
+</svg>
